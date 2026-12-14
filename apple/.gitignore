@@ -5,3 +5,4 @@ DerivedData/
 build/
 .DS_Store
 CatOBase/Info.plist
+lxc_inventory.tsv
